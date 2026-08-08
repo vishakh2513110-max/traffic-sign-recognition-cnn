@@ -2,7 +2,7 @@
 
 A deep learning project for classifying traffic signs into 43 different classes using a Convolutional Neural Network (CNN) trained on the GTSRB (German Traffic Sign Recognition Benchmark) dataset.
 
-## 📌 Project Overview
+##  Project Overview
 
 Traffic Sign Recognition is an important computer vision problem for applications such as Advanced Driver Assistance Systems (ADAS) and autonomous vehicles.
 
@@ -10,7 +10,7 @@ The objective of this project is to build a CNN-based image classification model
 
 The model takes a traffic sign image as input and predicts which of the 43 traffic sign classes it belongs to.
 
-## 🎯 Objectives
+##  Objectives
 
 - Build a CNN-based traffic sign classification system.
 - Perform image preprocessing and normalization.
@@ -19,7 +19,7 @@ The model takes a traffic sign image as input and predicts which of the 43 traff
 - Analyze model performance using accuracy, precision, recall, F1-score, and a confusion matrix.
 - Save the trained model for future inference.
 
-## 📊 Dataset
+##  Dataset
 
 This project uses the **GTSRB (German Traffic Sign Recognition Benchmark)** dataset.
 
@@ -38,7 +38,7 @@ https://huggingface.co/datasets/bazyl/GTSRB
 - **Test samples:** 12,630
 - **Training samples:** 39,209
 
-## 🧠 Methodology
+##  Methodology
 
 The project follows the following pipeline:
 
@@ -70,7 +70,7 @@ Classification Report + Confusion Matrix
 Save Trained Model
 ```
 
-## 🏗️ CNN Architecture
+##  CNN Architecture
 
 ```text
 Input (30×30×3)
@@ -108,7 +108,7 @@ Dense (43) → Softmax
 - Epochs: 15
 - Batch Size: 64
 
-## 📈 Results
+##  Results
 
 | Metric | Score |
 |---|---|
@@ -119,7 +119,7 @@ Dense (43) → Softmax
 
 The model shows strong generalization, with training and validation curves closely tracking each other, indicating minimal overfitting. The confusion matrix shows a strong diagonal pattern, confirming correct classification across most of the 43 classes, with minor confusion occurring between visually similar signs (e.g., different speed limit signs).
 
-## 🧠 Why These Design Choices?
+##  Why These Design Choices?
 
 | Choice | Reason |
 |---|---|
@@ -131,7 +131,7 @@ The model shows strong generalization, with training and validation curves close
 | Adam Optimizer | Combines momentum with adaptive learning rates for faster convergence |
 | Categorical Cross-Entropy | Standard loss function for multi-class classification problems |
 
-## 🚧 Challenges Faced
+##  Challenges Faced
 
 - **Similar-looking signs** (e.g., Speed Limit 30 vs 50) — addressed through CNN's ability to learn subtle visual differences
 - **Class imbalance** — some classes had significantly fewer training samples, affecting per-class performance
@@ -163,4 +163,4 @@ The model shows strong generalization, with training and validation curves close
 - [ ] Model deployment via Streamlit for live web-based predictions
 - [ ] TensorFlow Lite conversion for mobile/edge deployment
 
-##  Repository Structure
+
